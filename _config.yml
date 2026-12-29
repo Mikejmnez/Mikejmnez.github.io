@@ -1,12 +1,12 @@
 # Site setings
 name: 'Miguel Jimenez-Urias'
-description: 'Computational Physical Oceanographer'
+description: 'Computational Oceanographer'
 meta_description: ''
 logo:
 # Author image is used in site sidebar and greetings in the home page hero text
 author:
   image: 'profile0.png'
-  greetings: "I am a computational physical oceanographer interested in improving our understanding of ocean circulation, through the use of theory, computer simulations and global ocean circulation models. I am currently a postdoctoral fellow at Johns Hopkins University."
+  greetings: "I am a computational oceanographer interested in improving our understanding of ocean circulation, through the use of theory, computer simulations and global ocean circulation models. I currently work at OPeNDAP (remote, US-based)."
 favicon: 'assets/images/favicon.ico'
 baseurl: 
 production_url: https://royce.netlify.com/
