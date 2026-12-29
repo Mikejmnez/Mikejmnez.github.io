@@ -6,7 +6,7 @@ logo:
 # Author image is used in site sidebar and greetings in the home page hero text
 author:
   image: 'profile0.png'
-  greetings: "I am a computational oceanographer interested in improving our understanding of ocean circulation, through the use of theory, computer simulations and global ocean circulation models. I currently work at OPeNDAP (remote, US-based)."
+  greetings: "I am a computational oceanographer at OPeNDAP (remote, US-based). I build open-source software that lets scientists stream and analyze petabyte-scale Earth science data, and I develop mathematical methods for studying how the ocean and atmosphere stir and mix tracers."
 favicon: 'assets/images/favicon.ico'
 baseurl: 
 production_url: https://royce.netlify.com/
