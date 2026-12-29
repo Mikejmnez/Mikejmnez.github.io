@@ -1,12 +1,12 @@
 # Site setings
 name: 'Miguel Jimenez-Urias'
-description: 'Computational Physical Oceanographer'
+description: 'Computational Oceanographer'
 meta_description: ''
 logo:
 # Author image is used in site sidebar and greetings in the home page hero text
 author:
   image: 'profile0.png'
-  greetings: "I am a computational physical oceanographer interested in improving our understanding of ocean circulation, through the use of theory, computer simulations and global ocean circulation models. I am currently a postdoctoral fellow at Johns Hopkins University."
+  greetings: "I am a computational oceanographer at OPeNDAP (remote, US-based). I build open-source software that lets scientists stream and analyze petabyte-scale Earth science data, and I develop mathematical methods for studying how the ocean and atmosphere stir and mix tracers."
 favicon: 'assets/images/favicon.ico'
 baseurl: 
 production_url: https://royce.netlify.com/
@@ -16,7 +16,6 @@ disqus: 'justgoodthemes'
 ga_analytics: 
 
 # Contact form setings
-email: mjimen17@jh.edu
 # contact_page_description: "Horace theme comes with a contact form built-in. You can use this form with Formspree service and get up to 50 submissions for free. Also, you can easily switch to another service if you want."
 #thankyou_page_description: "Your message has been successfully sent. We will contact you very soon!"
 
@@ -43,8 +42,6 @@ navigation:
     url: /research
   - text: Teaching
     url: /teaching
-  - text: mjimen17@jh.edu
-    url: 
 
 # Required Plugins
 plugins_dir:
